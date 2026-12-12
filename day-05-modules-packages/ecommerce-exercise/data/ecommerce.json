@@ -1,0 +1,35 @@
+[
+  {
+    "record_type": "product",
+    "product_id": "P100",
+    "name": "Wireless Mouse",
+    "unit_price": 799.00
+  },
+  {
+    "record_type": "order",
+    "order_id": "O1001",
+    "customer_name": "Asha Rao",
+    "product_ids": ["P100"],
+    "status": "confirmed"
+  },
+  {
+    "record_type": "invoice",
+    "invoice_id": "INV1001",
+    "order_id": "O1001",
+    "items": [
+      {
+        "product_id": "P100",
+        "description": "Wireless Mouse",
+        "quantity": 2,
+        "unit_price": 799.00
+      },
+      {
+        "product_id": "SHIP",
+        "description": "Standard Shipping",
+        "quantity": 1,
+        "unit_price": 80.00
+      }
+    ],
+    "tax_rate": 0.18
+  }
+]
